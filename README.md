@@ -1,8 +1,16 @@
 # Wild Python MCP Starter
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![CI](https://github.com/WildDevs/wild-python-mcp-starter/actions/workflows/ci.yml/badge.svg)](https://github.com/WildDevs/wild-python-mcp-starter/actions/workflows/ci.yml)
-[![Discord](https://img.shields.io/badge/Discord-join%20the%20community-5865F2?logo=discord&logoColor=white)](https://discord.wild-devs.net)
+<div align="center">
+
+<img src="docs/assets/hero-python-mcp.svg" alt="Wild Python MCP Starter banner" width="900">
+
+<p><strong>MCP server. Python native.</strong></p>
+
+<a href="https://github.com/WildDevs/wild-python-mcp-starter/actions/workflows/ci.yml"><img src="https://github.com/WildDevs/wild-python-mcp-starter/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+<a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License: MIT"></a>
+<a href="https://discord.wild-devs.net"><img src="https://img.shields.io/badge/Discord-join%20the%20community-5865F2?logo=discord&logoColor=white" alt="Discord"></a>
+
+</div>
 
 A secure, production-minded MCP server template for Python.
 
@@ -126,6 +134,16 @@ uv run pyright
 The test suite covers protocol behavior, the shared tool contract, path
 containment, SSRF rules, HTTP auth and rate limits, and a stdio subprocess
 smoke test.
+
+## Wild Starters
+
+Part of the Wild Devs starter series. Each starter is independent, copyable and
+owned by the project that uses it.
+
+- [Wild Agentic Starter](https://github.com/WildDevs/wild-agentic-starter) - one ruleset that every coding agent reads.
+- [Wild Node Starter](https://github.com/WildDevs/wild-node-starter) - a production-minded Node.js and TypeScript stack.
+- [Wild Node MCP Starter](https://github.com/WildDevs/wild-node-mcp-starter) - a secure TypeScript MCP server.
+- [Wild Python MCP Starter](https://github.com/WildDevs/wild-python-mcp-starter) - a secure Python MCP server.
 
 ## Built by Wild Devs
 
