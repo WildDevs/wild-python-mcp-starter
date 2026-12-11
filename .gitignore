@@ -1,0 +1,15 @@
+# Wild Python MCP Starter
+
+.venv/
+__pycache__/
+*.py[cod]
+dist/
+build/
+*.egg-info/
+.env
+.env.*
+!.env.example
+.pytest_cache/
+.ruff_cache/
+.pyright/
+.DS_Store
